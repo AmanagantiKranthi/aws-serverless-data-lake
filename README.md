@@ -52,7 +52,7 @@ Use IAM roles rather than access keys, block public S3 access, enable encryption
 
 ## Project status
 
-The source code and documentation are published in this repository. A live AWS execution, CloudWatch run evidence, Athena results and cost measurements have not yet been supplied. Add those only after running the project in your own AWS account.
+The source code and deployment notes are published here. Run evidence from an AWS account (CloudWatch logs, Athena results and cost) has not been added yet.
 
 ## Author
 
